@@ -1,0 +1,21 @@
+{
+  "/etc/issue.net": "Welcome to openSUSE Tumbleweed-Slowroll 20261101 - Kernel %r (%t).",
+  "commandLine": [
+    "/home/yavuz/.local/share/../bin/fdroid update"
+  ],
+  "fdroiddata": {
+    "commitId": null,
+    "isDirty": true,
+    "modifiedFiles": [
+      "repo/typeon-server-9.4.1.apk"
+    ],
+    "untrackedFiles": []
+  },
+  "stages": {
+    "delete_disabled_builds": 1797533222285,
+    "process_apks": 1797533222285,
+    "scan_repo_files": 1797533222286
+  },
+  "startTimestamp": 1797522422000,
+  "subcommand": "update"
+}
